@@ -15,7 +15,6 @@
   venue_short: "ICML"
   year: 2027
   date: "2027-07-01"
-  track: Research Track
   authors:
     - Jinkyu Sung
     - name: Joonseok Lee
@@ -27,7 +26,6 @@
   venue_short: "WWW"
   year: 2027
   date: "2027-04-25"
-  track: Research Track
   authors:
     - Yebonn Han
     - Jinkyu Sung
@@ -40,7 +38,6 @@
   venue_short: "ICLR"
   year: 2027
   date: "2027-01-21"
-  track: Research Track
   authors:
     - Jinkyu Sung
     - name: Joonseok Lee
@@ -49,10 +46,10 @@
 - title: "When Co-occurrence is Not Enough: A Principled Signal Construction and Alignment in Sequential Recommendation"
   type: Conference
   venue: "ACM International Conference on Web Search and Data Mining (WSDM) Findings"
-  venue_short: "WSDM Findings"
+  venue_short: "WSDM"
   year: 2027
   date: "2026-11-04"
-  track: Research Track
+  track: Findings
   authors:
     - Junhyeong Park
     - Hyukjun Kwon
@@ -66,7 +63,6 @@
   venue_short: "ICLR"
   year: 2026
   date: "2026-01-21"
-  track: Research Track
   authors:
     - Jinkyu Sung
     - Myunggeum Jee
@@ -82,7 +78,6 @@
   venue_short: "SIGIR"
   year: 2025
   date: "2025-07-13"
-  track: Research Track
   authors:
     - Chanwoo Kim
     - Jinkyu Sung
