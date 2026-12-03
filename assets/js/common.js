@@ -30,11 +30,7 @@
         }
     }
 
-    if (themeMedia.addEventListener) {
-        themeMedia.addEventListener('change', followSystemTheme);
-    } else {
-        themeMedia.addListener(followSystemTheme);
-    }
+    themeMedia.addEventListener('change', followSystemTheme);
 
     const siteNavigation = document.querySelector('.site-navigation');
     const pageLinks = siteNavigation.querySelectorAll('.nav-link');

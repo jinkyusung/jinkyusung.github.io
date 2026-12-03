@@ -1,6 +1,6 @@
 ---
 layout: default
-title : Publications
+title: Publications
 navbar_title: Publications
 ---
 
@@ -14,9 +14,7 @@ navbar_title: Publications
             <span>&dagger; Corresponding author</span>
         </p>
     </div>
-    <div class="pub-list">
-        {% for item in sorted_pubs %}
-            {% include widgets/publication_item.html item=item %}
-        {% endfor %}
-    </div>
+    {% for item in sorted_pubs %}
+    {% include widgets/publication_item.html item=item %}
+    {% endfor %}
 </section>

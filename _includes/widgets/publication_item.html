@@ -2,13 +2,12 @@
 <article class="pub">
     <h3 class="pub-title">{{ item.title }}</h3>
     <p class="pub-authors">{% include widgets/author_list.html authors=item.authors %}</p>
-    <p class="pub-venue">{% if item.type == "Preprint" %}Submitted to {% endif %}{{ item.venue }}{% if item.year %}, {{ item.year }}{% endif %}</p>
+    <p class="pub-venue">{{ item.venue }}{% if item.year %}, {{ item.year }}{% endif %}</p>
     {% if item.links %}
     <div class="pub-links">
         {% for link in item.links %}
-        {% assign link_url = link[1].url | default: link[1] %}
-        {% if link_url and link_url != "" %}
-        <a target="_blank" rel="noopener" href="{{ link_url }}">{{ link[0] }}<i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        {% if link[1] and link[1] != "" %}
+        <a target="_blank" rel="noopener" href="{{ link[1] }}">{{ link[0] }}<i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
         {% endif %}
         {% endfor %}
     </div>
