@@ -1,18 +1,5 @@
 {% assign item = include.item %}
-{% assign venue_alias = "" %}
-{% if item.type == "Conference" %}
-{% if item.venue_short %}
-{% assign venue_alias = item.venue_short %}
-{% elsif item.venue contains "(" %}
-{% assign venue_alias = item.venue | split: "(" | last | replace: ")", "" %}
-{% endif %}
-{% endif %}
 <article class="pub">
-    <p class="pub-eyebrow">
-        <span>{{ item.type }}</span>
-        {%- if venue_alias != "" %}<span>{{ venue_alias }}</span>{% endif -%}
-        {%- if item.track %}<span>{{ item.track }}</span>{% endif -%}
-    </p>
     <h3 class="pub-title">{{ item.title }}</h3>
     <p class="pub-authors">{% include widgets/author_list.html authors=item.authors %}</p>
     <p class="pub-venue">{% if item.type == "Preprint" %}Submitted to {% endif %}{{ item.venue }}{% if item.year %}, {{ item.year }}{% endif %}</p>

@@ -12,7 +12,6 @@
 - title: "Scalable Item Attribute Simulation with Cross-Denoising"
   type: Preprint
   venue: "International Conference on Machine Learning (ICML)"
-  venue_short: "ICML"
   year: 2027
   date: "2027-07-01"
   authors:
@@ -23,7 +22,6 @@
 - title: "Preference-aligned Stochastic Flow Maps for Sequential Recommendation"
   type: Preprint
   venue: "ACM Web Conference (WWW)"
-  venue_short: "WWW"
   year: 2027
   date: "2027-04-25"
   authors:
@@ -35,7 +33,6 @@
 - title: "Continuous-Time Sequential Recommendation via Personalized Gated Neural Flow"
   type: Preprint
   venue: "International Conference on Learning Representations (ICLR)"
-  venue_short: "ICLR"
   year: 2027
   date: "2027-01-21"
   authors:
@@ -46,10 +43,8 @@
 - title: "When Co-occurrence is Not Enough: A Principled Signal Construction and Alignment in Sequential Recommendation"
   type: Conference
   venue: "ACM International Conference on Web Search and Data Mining (WSDM) Findings"
-  venue_short: "WSDM"
   year: 2027
   date: "2026-11-04"
-  track: Findings
   authors:
     - Junhyeong Park
     - Hyukjun Kwon
@@ -60,7 +55,6 @@
 - title: "A Scalable Inter-edge Correlation Modeling in CopulaGNN for Link Sign Prediction"
   type: Conference
   venue: "International Conference on Learning Representations (ICLR)"
-  venue_short: "ICLR"
   year: 2026
   date: "2026-01-21"
   authors:
@@ -75,7 +69,6 @@
 - title: "Graph Spectral Filtering with Chebyshev Interpolation for Recommendation"
   type: Conference
   venue: "ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)"
-  venue_short: "SIGIR"
   year: 2025
   date: "2025-07-13"
   authors:

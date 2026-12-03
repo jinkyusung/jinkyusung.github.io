@@ -4,7 +4,7 @@
     <ul class="entry-list">
         {% for item in site.data.profile.education %}
         <li class="entry">
-            {% if item.logo %}<img src="{{ item.logo }}" alt="{{ item.name }} logo" class="entry-logo">{% endif %}
+            {% if item.logo %}<img src="{{ item.logo }}" alt="{{ item.name }} logo" class="entry-logo{% if item.logo_mono %} entry-logo-mono{% endif %}">{% endif %}
             <div class="entry-body">
                 <div class="entry-head">
                     <h3 class="entry-title">{{ item.name }}</h3>
@@ -24,7 +24,7 @@
     <ul class="entry-list">
         {% for item in site.data.experience %}
         <li class="entry">
-            {% if item.logo %}<img src="{{ item.logo }}" alt="{{ item.name }} logo" class="entry-logo">{% endif %}
+            {% if item.logo %}<img src="{{ item.logo }}" alt="{{ item.name }} logo" class="entry-logo{% if item.logo_mono %} entry-logo-mono{% endif %}">{% endif %}
             <div class="entry-body">
                 <div class="entry-head">
                     <h3 class="entry-title">{{ item.name }}</h3>

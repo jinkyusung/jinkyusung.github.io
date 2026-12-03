@@ -332,6 +332,7 @@ html[data-theme="dark"] .theme-switch::before {
     display: inline-flex;
     font-size: 15px;
     gap: 0.4rem;
+    white-space: nowrap;
 }
 
 .profile-links a:hover {
@@ -392,6 +393,10 @@ html[data-theme="dark"] .theme-switch::before {
     height: 48px;
     object-fit: contain;
     width: 48px;
+}
+
+html[data-theme="dark"] .entry-logo-mono {
+    filter: brightness(0) invert(0.9);
 }
 
 .entry-body {
@@ -458,21 +463,6 @@ html[data-theme="dark"] .theme-switch::before {
 .pub {
     border-bottom: 1px solid var(--border);
     padding: 1.5rem 0;
-}
-
-.pub-eyebrow {
-    color: var(--text-secondary);
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    line-height: 1.4;
-    margin-bottom: 0.5rem;
-    text-transform: uppercase;
-}
-
-.pub-eyebrow span + span::before {
-    content: "·";
-    margin: 0 0.5em;
 }
 
 .pub-title {

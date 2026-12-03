@@ -40,6 +40,7 @@ portrait_caption: Jinkyu Sung                # [WEB]
 education:
 - name: Seoul National University
   logo: /assets/images/logo_snu.png          # [WEB]
+  logo_mono: true                            # [WEB] single-color logo, recolored in dark mode
   location: "Seoul, South Korea"             # [CV]
   lines:
     - "Ph.D. Student in Artificial Intelligence"
