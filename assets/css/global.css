@@ -1,7 +1,7 @@
 @charset "utf-8";
 
 :root {
-    --font-sans: "Pretendard GOV Variable", "Pretendard GOV", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
+    --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;
     --page-bg: #ffffff;
     --border: #dee3e9;
     --text: #1c2b33;
