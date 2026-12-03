@@ -6,16 +6,17 @@ navbar_title: Publications
 
 {% assign sorted_pubs = site.data.publications | where_exp: "p", "p.type != 'Preprint'" | sort: "date" | reverse %}
 
-<div class="row">
-    <div class="col-12">
-        <p class="publication-author-legend text-muted">
+<section class="section section-first">
+    <div class="page-head">
+        <h1 class="page-title">Publications</h1>
+        <p class="pub-legend">
             <span>* Equal contribution</span>
             <span>&dagger; Corresponding author</span>
         </p>
-        <div class="publication-list">
-            {% for item in sorted_pubs %}
-                {% include widgets/publication_item.html item=item %}
-            {% endfor %}
-        </div>
     </div>
-</div>
+    <div class="pub-list">
+        {% for item in sorted_pubs %}
+            {% include widgets/publication_item.html item=item %}
+        {% endfor %}
+    </div>
+</section>
