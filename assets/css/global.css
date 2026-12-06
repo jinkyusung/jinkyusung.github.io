@@ -513,9 +513,6 @@ html[data-theme="dark"] .entry-logo-mono {
 
 .pub-authors strong {
     color: var(--text);
-    font-weight: inherit;
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
 }
 
 .author-mark {
