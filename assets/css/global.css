@@ -92,7 +92,7 @@ img {
 }
 
 strong {
-    font-weight: 600;
+    font-weight: 500;
 }
 
 a {
@@ -340,7 +340,7 @@ html[data-theme="dark"] .theme-switch::before {
 }
 
 .profile-bio a {
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .profile-bio strong {
@@ -443,7 +443,7 @@ html[data-theme="dark"] .theme-switch::before {
 
 .entry-title {
     font-size: 17px;
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.45;
 }
 
@@ -496,7 +496,7 @@ html[data-theme="dark"] .theme-switch::before {
 
 .pub-title {
     font-size: 17px;
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: -0.015em;
     line-height: 1.45;
 }
@@ -535,7 +535,7 @@ html[data-theme="dark"] .theme-switch::before {
     align-items: center;
     display: inline-flex;
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 500;
     gap: 0.375rem;
 }
 
@@ -568,10 +568,6 @@ html[data-theme="dark"] .theme-switch::before {
     .profile-header {
         align-items: flex-start;
         gap: 1rem;
-    }
-
-    .profile-bio.text-justify-hyphenate {
-        text-align: left;
     }
 
     .section:not(.section-first) {
