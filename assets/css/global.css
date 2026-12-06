@@ -345,10 +345,6 @@ html[data-theme="dark"] .theme-switch::before {
     padding-left: 1.25rem;
 }
 
-.profile-interests li {
-    font-weight: 600;
-}
-
 .profile-links {
     align-self: stretch;
     display: flex;
@@ -517,6 +513,9 @@ html[data-theme="dark"] .entry-logo-mono {
 
 .pub-authors strong {
     color: var(--text);
+    font-weight: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 .author-mark {
