@@ -121,7 +121,6 @@ a:hover {
     position: fixed;
     right: 0;
     top: 0;
-    transition: background-color 0.2s ease;
     z-index: 1030;
 }
 
