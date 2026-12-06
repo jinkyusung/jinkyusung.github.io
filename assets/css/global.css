@@ -418,17 +418,6 @@ html[data-theme="dark"] .theme-switch::before {
     margin-top: 1.75rem;
 }
 
-.entry-logo {
-    flex-shrink: 0;
-    height: 40px;
-    object-fit: contain;
-    width: 40px;
-}
-
-html[data-theme="dark"] .entry-logo-mono {
-    filter: brightness(0) invert(0.9);
-}
-
 .entry-body {
     flex: 1 1 auto;
     min-width: 0;

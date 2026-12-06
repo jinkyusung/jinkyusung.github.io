@@ -32,7 +32,7 @@ two can no longer disagree.
 | `_data/academic_service.yml` | academic service |
 | `_data/navigation.yml` | navbar entries, incl. where the CV PDF is published |
 
-A handful of fields are commented `[CV]` (e.g. `location`) or `[WEB]` (e.g. `logo`,
+A handful of fields are commented `[CV]` (e.g. `location`) or `[WEB]` (e.g. `portrait_url`,
 `short_bio`) because only one of the two outputs has a sensible place for them. Everything
 else is rendered in both.
 
