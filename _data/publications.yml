@@ -51,6 +51,8 @@
     - Jinkyu Sung
     - name: Joonseok Lee
       corresponding_author: true
+  links:
+    Paper: http://www.joonseok.net/papers/wsdm27_casca.pdf
 
 - title: "A Scalable Inter-edge Correlation Modeling in CopulaGNN for Link Sign Prediction"
   type: Conference
